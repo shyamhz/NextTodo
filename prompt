@@ -1,0 +1,214 @@
+Instructions
+Revise the Next.js lessons covered in class and build a project that demonstrates the major concepts from the syllabus.
+
+You can build any project you want. It can be a simple app, a productivity tool, a dashboard, a content app, a mini SaaS, a notes app, a blog, a task manager, a product listing app, or any other idea. The project idea is flexible, but the implementation must clearly cover the concepts taught in class.
+
+Your project should include:
+
+Next.js project setup
+
+File based routing
+
+Layouts in Next.js
+
+Multiple pages/routes
+
+Server Side Rendering where needed
+
+Static Site Generation where needed
+
+Incremental Static Regeneration where needed
+
+API Routes
+
+GET, POST, PUT/PATCH and DELETE operations
+
+Database connection
+
+Structured API responses
+
+Proper error handling
+
+Server Actions
+
+use server directive
+
+Clear use case where Server Actions make sense
+
+Clear difference between API Routes and Server Actions in your implementation
+
+You should revise the class lessons before starting:
+
+Next.js lesson 1
+https://courses.chaicode.com/learn/home/Web-Dev-Cohort-2026/Web-Dev-Cohort-for-2026/section/768095/lesson/4945191
+
+Next.js lesson 2
+https://courses.chaicode.com/learn/home/Web-Dev-Cohort-2026/Web-Dev-Cohort-for-2026/section/768095/lesson/4945192
+
+TLDraw reference
+https://www.tldraw.com/f/l0Ez0-6EsZs91vKW0DPDu?d=v64.-428.1807.1233.page
+
+This assignment is not about making a very big project. A small but complete project with correct Next.js concepts is better than a large broken project.
+
+Focus on:
+
+clean routing
+
+correct rendering strategy
+
+proper API design
+
+database integration
+
+server actions
+
+readable code
+
+meaningful error handling
+
+clear project structure
+
+Submission Instructions
+Your submission must include:
+
+Public GitHub repository link
+Live deployed link, if possible
+Demo video link, if asked on platform
+README file
+Your README should include:
+
+Project title
+Project overview
+Tech stack used
+Features implemented
+How to run locally
+Environment variables required
+Database setup instructions
+Routes/pages included
+API routes included
+Server Actions used
+Rendering strategies used:
+SSR
+SSG
+ISR
+What concepts from class are covered
+Any assumptions or limitations
+Make sure your project runs properly before submission. Broken setup, missing .env.example, unclear README, or incomplete instructions will affect evaluation.
+
+Evaluation Parameters
+1. Project Idea and Completion (10 Marks)
+Project is complete enough to review
+
+App has a clear use case
+
+Features are connected logically
+
+Project is not just random pages
+
+2. Next.js Routing and Layouts (15 Marks)
+File based routing is used correctly
+
+Multiple routes/pages are present
+
+Layouts are implemented properly
+
+Folder structure is understandable
+
+3. Rendering Strategies (20 Marks)
+SSR is used where dynamic request-time data is needed
+
+SSG is used where static data makes sense
+
+ISR is used correctly for revalidation
+
+Student can explain why each strategy was used
+
+4. API Routes (20 Marks)
+API routes are implemented
+
+GET, POST, PUT/PATCH and DELETE are covered
+
+Responses are structured properly
+
+Error handling is present
+
+HTTP methods are used correctly
+
+5. Database Integration (15 Marks)
+App connects with a database
+
+Data is created, read, updated and deleted
+
+DB logic is separated cleanly
+
+Environment variables are used properly
+
+6. Server Actions (15 Marks)
+Server Actions are implemented
+
+use server directive is used correctly
+
+Server Actions are used for a meaningful flow
+
+Student understands Server Actions vs API Routes
+
+7. Code Quality (10 Marks)
+Code is readable
+
+Naming is clean
+
+Components are organized
+
+Repeated logic is avoided
+
+Error cases are handled
+
+8. README and Documentation (10 Marks)
+README is clear
+
+Setup steps work
+
+Concepts covered are mentioned
+
+.env.example is provided
+
+Project structure is explained
+
+9. Deployment and Demo (5 Marks)
+Live link works, if submitted
+
+Demo is understandable, if submitted
+
+App does not crash during basic usage
+
+10. Overall Understanding 10 Marks
+Student shows understanding of full stack Next.js
+
+Project reflects concepts taught in class
+
+Implementation choices are explainable
+
+Work feels thoughtful, not copied
+
+build a basic todo app which follow all this requirement
+
+use shadcn and tailwindcss next js drizlle and pg
+use thier latest version (follow docs if you need support)
+
+it should be a mvp which follow all this 
+
+
+use a token save mode so token safe a lot
+
+
+follow docs if needed
+
+
+use npm 
+
+spin a pg table using docker compose file 
+
+use docker compose up -d command for that
+
+pg user name pg db pg all pg 
+

@@ -1,0 +1,132 @@
+{
+  "id": "019e9d2c-aec0-7453-8593-d92dbeeef881",
+  "name": "Rename project brand Aura to NextTodo",
+  "description": "Rename all project branding from \"Aura\" to \"NextTodo\" across the codebase including: footer, navbar, mobile-sidebar, app layout, marketing pages, about page, and protected layout. Changes are text replacements only - no functionality changes.",
+  "status": "complete",
+  "worktree": {
+    "path": "/data/code/third_party/Next-Js-Practice",
+    "branch": "main",
+    "commit": "fa8f65efef1779cfa37d773c3b5a1053e9894795"
+  },
+  "scoping": {
+    "goal": {
+      "answer": "Rename all project branding from \"Aura\" to \"NextTodo\" in UI text and README documentation",
+      "confirmedAt": "2026-06-06T13:45:03.596Z"
+    },
+    "criteria": {
+      "answer": "All 7 UI files have 'Aura' → 'NextTodo' text replacements\nREADME.md updated with new brand name\npnpm build completes successfully\ngrep finds no remaining 'Aura' brand references in src/ and README",
+      "confirmedAt": "2026-06-06T13:45:03.596Z"
+    },
+    "constraints": {
+      "answer": "Text substitutions only - no functionality changes. README will be updated.",
+      "confirmedAt": "2026-06-06T13:45:03.596Z"
+    },
+    "phases": {
+      "answer": "Replace brand names",
+      "confirmedAt": "2026-06-06T13:45:03.596Z"
+    },
+    "assumptions": {
+      "answer": "New brand name is \"NextTodo\" (confirmed by user). package.json internal name \"todo-app\" does not need changing. README update confirmed.",
+      "confirmedAt": "2026-06-06T13:45:03.596Z"
+    }
+  },
+  "phases": [
+    {
+      "id": "phase-1",
+      "index": 1,
+      "name": "Replace brand names",
+      "goal": "Replace 'Aura' → 'NextTodo' in all UI text and README",
+      "description": "",
+      "parallel": false,
+      "status": "completed",
+      "steps": [
+        {
+          "id": "step-1",
+          "index": 1,
+          "description": "Update 7 UI component files: footer.tsx, navbar.tsx, mobile-sidebar.tsx, app/layout.tsx, (marketing)/page.tsx, (marketing)/about/page.tsx, (protected)/layout.tsx",
+          "status": "verified",
+          "verification": {
+            "command": "grep -r 'Aura' src/ returns no brand matches",
+            "retries": 2,
+            "retryDelayMs": 1000
+          },
+          "parallel": false,
+          "startedAt": "2026-06-06T13:45:11.403Z",
+          "completedAt": "2026-06-06T13:45:40.082Z",
+          "result": {
+            "success": true,
+            "exitCode": 0,
+            "stdout": "",
+            "stderr": "",
+            "completedAt": "2026-06-06T13:45:40.082Z"
+          }
+        },
+        {
+          "id": "step-2",
+          "index": 2,
+          "description": "Update README.md with new brand name 'NextTodo'",
+          "status": "verified",
+          "verification": {
+            "command": "grep 'Aura' README.md returns no matches",
+            "retries": 2,
+            "retryDelayMs": 1000
+          },
+          "parallel": false,
+          "startedAt": "2026-06-06T13:45:42.495Z",
+          "completedAt": "2026-06-06T13:45:55.864Z",
+          "result": {
+            "success": true,
+            "exitCode": 0,
+            "stdout": "",
+            "stderr": "",
+            "completedAt": "2026-06-06T13:45:55.864Z"
+          }
+        },
+        {
+          "id": "step-3",
+          "index": 3,
+          "description": "Verify build succeeds",
+          "status": "verified",
+          "verification": {
+            "command": "pnpm build exits 0",
+            "retries": 2,
+            "retryDelayMs": 1000
+          },
+          "parallel": false,
+          "startedAt": "2026-06-06T13:45:57.936Z",
+          "completedAt": "2026-06-06T13:46:10.217Z",
+          "result": {
+            "success": true,
+            "exitCode": 0,
+            "stdout": "",
+            "stderr": "",
+            "completedAt": "2026-06-06T13:46:10.217Z"
+          }
+        }
+      ],
+      "startedAt": "2026-06-06T13:45:06.781Z",
+      "completedAt": "2026-06-06T13:46:15.128Z",
+      "summary": "Brand rename complete: All 7 UI files updated with \"NextTodo\" branding, README.md updated, and build verified successful. Total 13 text substitutions across 8 files."
+    }
+  ],
+  "decisions": [],
+  "memories": [],
+  "createdAt": "2026-06-06T13:43:31.775Z",
+  "updatedAt": "2026-06-06T13:47:38.170Z",
+  "goal": "Rename all project branding from \"Aura\" to \"NextTodo\" in UI text and README documentation",
+  "successCriteria": [
+    "All 7 UI files have 'Aura' → 'NextTodo' text replacements",
+    "README.md updated with new brand name",
+    "pnpm build completes successfully",
+    "grep finds no remaining 'Aura' brand references in src/ and README"
+  ],
+  "constraints": [
+    "Text substitutions only - no functionality changes. README will be updated."
+  ],
+  "lastActiveAt": "2026-06-06T13:45:06.781Z",
+  "grade": {
+    "grade": "B",
+    "rationale": "The rename goal was met and the build was genuinely executed, but the gate rationales remain thin—F2 and C1 cite counts like \"all 8 files\" and \"7 UI files\" without listing specific filenames such as footer.tsx or navbar.tsx. Additionally, the total diff includes an unrelated docker-compose.yml change (removing version: '3.8'), which is outside the stated scope and prevents the work from being completely clean.",
+    "gradedAt": "2026-06-06T13:47:38.170Z"
+  }
+}

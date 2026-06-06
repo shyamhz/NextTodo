@@ -1,0 +1,16 @@
+
+services:
+  postgres:
+    image: postgres:15-alpine
+    container_name: nextjs-todo-postgres
+    ports:
+      - '5432:5432'
+    environment:
+      POSTGRES_USER: pg
+      POSTGRES_PASSWORD: pg
+      POSTGRES_DB: pg
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+volumes:
+  pgdata:

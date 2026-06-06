@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "fermentId": "019e9d31-ef95-725b-93f1-f7506af76c15",
+  "phaseId": "phase-1",
+  "phaseName": "Neo-brutalist design system",
+  "attempt": 1,
+  "timestamp": "2026-06-06T13:58:09.883Z",
+  "goal": "Update globals.css with brutalist design tokens and update core UI components",
+  "summary": "Phase 1 complete: globals.css updated with brutalist colors (cream bg, red accent, black borders), shadow-brutal utilities added. Button, Card, Input components all have 2px black borders and hard offset shadows. Build verified successful.",
+  "stepSummaries": "  1. Update globals.css: cream background, thick black borders, hard offset shadows, red accents, remove rounded corners [done]\n  2. Update Button component: thick black borders, hard shadow, brutalist variants [done]\n  3. Update Card component: thick black borders, hard shadow [done]\n  4. Update Input component: thick black borders, no rounded corners [done]\n  5. Verify build succeeds [done]",
+  "diffAvailable": true,
+  "diffFilesChanged": "README.md                          |  4 ++--\n docker-compose.yml                 |  1 -\n src/app/(marketing)/about/page.tsx |  4 ++--\n src/app/(marketing)/page.tsx       |  4 ++--\n src/app/(protected)/layout.tsx     |  2 +-\n src/app/globals.css                | 38 ++++++++++++++++++++++++++------------\n src/app/layout.tsx                 |  2 +-\n src/components/footer.tsx          |  2 +-\n src/components/mobile-sidebar.tsx  |  4 ++--\n src/components/navbar.tsx          |  2 +-\n src/components/ui/button.tsx       | 22 +++++++++++-----------\n src/components/ui/card.tsx         |  2 +-\n src/components/ui/input.tsx        |  2 +-\n 13 files changed, 51 insertions(+), 38 deletions(-)",
+  "flags": [],
+  "derivedGrade": "A",
+  "reviewerRationale": "All gates pass; project checks validate.",
+  "gateVerdicts": [
+    {
+      "id": "F1",
+      "verdict": "pass",
+      "rationale": "All 5 steps verified: globals.css has brutalist tokens, Button/Card/Input updated, build passed",
+      "evidence": "grep confirms brutalist CSS, pnpm build exits 0"
+    },
+    {
+      "id": "F2",
+      "verdict": "pass",
+      "rationale": "Phase goal achieved: brutalist design system ready for application to pages",
+      "evidence": "All UI components now use border-2 border-black shadow-brutal"
+    },
+    {
+      "id": "F3",
+      "verdict": "pass",
+      "rationale": "No items deferred - all 5 steps completed successfully",
+      "evidence": "All steps done, build passes"
+    }
+  ],
+  "projectChecks": {
+    "discovered": true,
+    "anyFailed": false,
+    "commands": [
+      {
+        "kind": "lint",
+        "command": "npm run lint",
+        "exitCode": 0,
+        "durationMs": 0,
+        "timedOut": false
+      }
+    ]
+  }
+}
